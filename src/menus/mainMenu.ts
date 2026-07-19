@@ -1,4 +1,5 @@
 import { pergunta } from "../utils/input";
+import { menuRelatorios } from "./relatorioMenu";
 import { menuAutores } from "./autormenu";
 import { menuLivros } from "./livromenu";
 import { menuClientes } from "./clienteMenu";
@@ -34,7 +35,7 @@ export async function menuPrincipal(): Promise<void> {
         await menuEmprestimos();
         break;
       case "5":
-        console.log("Relatórios ainda serão implementados.");
+        await menuRelatorios();
         break;
       case "0":
         console.log("Encerrando aplicação. Até logo!");
