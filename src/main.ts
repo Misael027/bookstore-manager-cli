@@ -1,9 +1,9 @@
 import { testarConexao } from "./database/connection";
-import { menuAutores } from "./menus/automenu";
+import { menuLivros } from "./menus/livromenu";
 
 async function main(): Promise<void> {
   await testarConexao();
-  await menuAutores();
+  await menuLivros();
 }
 
 main();
