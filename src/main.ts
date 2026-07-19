@@ -1,1 +1,7 @@
-console.log("BookStore Manager CLI - projeto iniciado!");
+import { testarConexao } from "./database/connection";
+
+async function main(): Promise<void> {
+  await testarConexao();
+}
+
+main();
